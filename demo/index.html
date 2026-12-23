@@ -4,11 +4,13 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Conversation Drop-off Analysis</title>
 <link rel="stylesheet" href="styles.css">
-<script src="data.js" defer></script><script src="app.js?v=20261113-voice" defer></script>
-<link rel="stylesheet" href="research-web.css?v=20261113">
+<script src="data.js" defer></script><script src="app.js?v=20261223-darkplot" defer></script>
+<link rel="stylesheet" href="research-web.css?v=20261223-darkplot">
 </head>
 <body class="research-web dropoff-project">
-<main>
+<a class="skip-link" href="#overview">Skip to analysis</a>
+<nav class="research-nav" aria-label="Research sections"><a class="research-name" href="#overview">Teresa Ristow</a><div><a href="#overview">Overview</a><a href="#methods-title">Methods</a><a href="#source">Source</a></div></nav>
+<main id="overview">
 <p class="eyebrow">TERESA RISTOW · RESEARCH METHODS</p>
 <h1>Where do responses get shorter?</h1>
 <p class="intro">I use changes in response length to find turns worth taking a closer look at. Try a synthetic example with a known change, then compare the patterns in public research interviews.</p>
@@ -20,10 +22,12 @@
 <label>Analysis view<select id="scenario"><option value="all_turns">All recorded turns</option><option value="exclude_first">Exclude first response</option><option value="exclude_final">Exclude each final response</option><option value="fixed_cohort_10">Same conversations through turn 10</option></select></label>
 </div>
 <p id="context" class="context" aria-live="polite"></p>
+<div class="analysis-grid"><div class="plot-panel">
 <div class="chart-head"><h3>Average participant response length</h3><span>Words per response</span></div>
 <svg id="chart" viewBox="0 0 900 300" role="img" aria-labelledby="chart-title chart-desc"><title id="chart-title">Average response length by turn</title><desc id="chart-desc"></desc></svg>
 <p class="small">The chart shows turns with at least 100 responses. Open the table to see how many responses remain at each turn.</p>
-<h3>Four ways to locate a change</h3>
+</div><aside class="turn-inspector" aria-labelledby="inspect-title"><h3 id="inspect-title">Inspect this turn</h3><label>Participant turn<select id="selected-turn"></select></label><dl aria-live="polite"><div><dt>Average words</dt><dd id="selected-mean">—</dd></div><div><dt>Median words</dt><dd id="selected-median">—</dd></div><div><dt>Responses (n)</dt><dd id="selected-count">—</dd></div></dl><p class="small">Later turns can include fewer conversations. Turn position is not the same question across interviews.</p></aside></div>
+<h3 id="methods-title">Four ways to locate a change</h3>
 <div class="methods" id="methods"></div>
 <p id="interpretation" class="interpretation" aria-live="polite"></p>
 <details><summary>Show response counts and averages</summary><div class="table-wrap"><table><thead><tr><th>Participant turn</th><th>Responses</th><th>Average words</th><th>Median words</th></tr></thead><tbody id="rows"></tbody></table></div></details>
@@ -35,6 +39,6 @@
 <ul><li>First responses can be short acknowledgments.</li><li>Final responses can be brief because the interview is complete.</li><li>Later turns include fewer people. The same-conversation view holds the group fixed through turn 10, but represents longer interviews only.</li></ul>
 <p>This analysis doesn't include human ratings of engagement. The public-data example lets me check how the workflow behaves and how much the results change across views. It doesn't tell me whether someone disengaged.</p>
 </section>
-<footer>Public example: <a href="https://huggingface.co/datasets/Anthropic/AnthropicInterviewer">Anthropic Interviewer</a> · Data attributed under the publisher's CC-BY statement. Synthetic examples contain numeric counts only. No interview text or participant identifiers are included here. <a href="../README.md">Read the method and reproduction steps</a>.</footer>
+<footer id="source">Public example: <a href="https://huggingface.co/datasets/Anthropic/AnthropicInterviewer">Anthropic Interviewer</a> · Data attributed under the publisher's CC-BY statement. Synthetic examples contain numeric counts only. No interview text or participant identifiers are included here. <a href="../README.md">Read the method and reproduction steps</a>.</footer>
 </main>
 </body></html>

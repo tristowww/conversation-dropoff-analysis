@@ -6,7 +6,7 @@ This project turns that question into a repeatable analysis and an interactive r
 
 **[Open the interactive example](https://tristowww.github.io/conversation-dropoff-analysis/)** · [Read the findings](docs/FINDINGS.md) · [Method and assumptions](docs/METHOD.md) · [Data attribution](docs/DATA.md)
 
-![Interactive example showing a known synthetic decline](docs/demo-preview.png)
+![Conversation-analysis example with a dark chart and selected-turn details](docs/dark-plot-preview.jpg)
 
 ## What a decision-maker can learn
 

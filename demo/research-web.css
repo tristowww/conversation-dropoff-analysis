@@ -1,16 +1,15 @@
-/* Teresa Ristow research web system v1 — shared across the three public sites.
-   Sans-serif reading, monospace controls, exact green brand tokens. */
+/* Dark Plot Studio — selected option 6. Data and methods retain their sources. */
 :root {
-  --rw-forest: #123e35;
-  --rw-teal: #245a60;
-  --rw-sage: #b9cdbd;
-  --rw-mint: #e8f2ec;
-  --rw-soft: #f2f7f4;
-  --rw-lime: #ddf49b;
-  --rw-paper: #f7f7f0;
-  --rw-line: #d5ddd7;
-  --rw-ink: #17211f;
-  --rw-muted: #59655f;
+  --rw-forest: #7837b5;
+  --rw-teal: #7837b5;
+  --rw-sage: #ddc3f4;
+  --rw-mint: #f0e5fc;
+  --rw-soft: #faf7fd;
+  --rw-lime: #c5f675;
+  --rw-paper: #ffffff;
+  --rw-line: #dedbe6;
+  --rw-ink: #17171f;
+  --rw-muted: #565363;
   --rw-sans: "Segoe UI", Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Arial, sans-serif;
   --rw-mono: "Cascadia Code", "SFMono-Regular", Consolas, "Liberation Mono", monospace;
 }
@@ -128,4 +127,66 @@ body.research-web {
 }
 @media(prefers-reduced-motion:reduce) {
   .research-web *, .research-web *::before, .research-web *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+}
+
+/* Current conversation page: light workspace, dark plot, lilac inspector. */
+.dropoff-project .research-nav { display:flex; align-items:center; justify-content:space-between; gap:24px; padding:20px max(24px,calc((100vw - 1180px)/2)); background:#17171f; color:#f8f7fc; }
+.dropoff-project .research-nav a { color:#f8f7fc; text-decoration:none; font-weight:600; }
+.dropoff-project .research-nav .research-name { font-size:1.15rem; letter-spacing:-.02em; }
+.dropoff-project .research-nav>div { display:flex; flex-wrap:wrap; gap:24px; font-size:.88rem; }
+.dropoff-project .research-nav a:hover { color:#c5f675; }
+.dropoff-project .research-nav a:focus-visible { outline-color:#c5f675; }
+.dropoff-project .skip-link { position:absolute; top:0; left:16px; z-index:2; padding:8px 14px; background:#c5f675; color:#17171f; transform:translateY(-120%); }
+.dropoff-project .skip-link:focus { transform:translateY(0); }
+.dropoff-project main { max-width:1252px; padding:40px 36px; }
+.dropoff-project .eyebrow { border:0; padding:0; font-family:var(--rw-sans); letter-spacing:.08em; }
+.dropoff-project h1 { font-weight:750; }
+.dropoff-project section { border:0; border-radius:0; padding:0; margin-bottom:38px; }
+.dropoff-project .heading { border:0; margin-bottom:18px; padding-bottom:0; }
+.dropoff-project .badge { background:#ffc4c7; border:0; color:#17171f; border-radius:20px; padding:6px 12px; font-family:var(--rw-sans); letter-spacing:0; }
+.dropoff-project label { font-family:var(--rw-sans); font-size:.85rem; letter-spacing:0; }
+.dropoff-project select { border:1px solid #b7b1c2; border-radius:10px; color:#17171f; min-height:44px; }
+.dropoff-project .context { margin-bottom:18px; }
+.dropoff-project .analysis-grid { display:grid; grid-template-columns:minmax(0,1fr) 240px; gap:18px; align-items:stretch; }
+.dropoff-project .plot-panel { min-width:0; padding:18px 20px 12px; border-radius:18px; background:#202027; color:#f8f7fc; }
+.dropoff-project .chart-head { margin-bottom:12px; align-items:start; }
+.dropoff-project .chart-head h3 { color:#f8f7fc; margin:0; font-size:1.2rem; line-height:1.3; }
+.dropoff-project .chart-head span { color:#c7c3d1; white-space:nowrap; }
+.dropoff-project #chart { overflow:hidden; }
+.dropoff-project #chart text { font-family:var(--rw-sans); }
+.dropoff-project #chart circle { cursor:pointer; }
+.dropoff-project .plot-panel .small { color:#c7c3d1; font-size:.82rem; margin:10px 0 0; }
+.dropoff-project .turn-inspector { min-width:0; background:#f0e5fc; border-radius:18px; padding:22px; }
+.dropoff-project .turn-inspector h3 { margin:0 0 20px; font-size:1.25rem; }
+.dropoff-project .turn-inspector dl { margin:14px 0; font-variant-numeric:tabular-nums; }
+.dropoff-project .turn-inspector dl>div { padding:10px 0; border-bottom:1px solid #ccbedc; }
+.dropoff-project .turn-inspector dt { font-size:.88rem; color:#565363; }
+.dropoff-project .turn-inspector dd { margin:0; font-size:1.6rem; font-weight:700; line-height:1.4; }
+.dropoff-project .turn-inspector .small { font-size:.79rem; line-height:1.6; }
+.dropoff-project .methods { background:#f0e5fc; border:0; border-radius:14px; }
+.dropoff-project .method { padding:18px; }
+.dropoff-project .method+.method { border-color:#ccbedc; }
+.dropoff-project .method strong { color:#17171f; font:700 1.35rem/1.4 var(--rw-sans); }
+.dropoff-project .interpretation { border:0; border-left:3px solid #7837b5; border-radius:0; background:#faf7fd; }
+.dropoff-project summary { color:#7837b5; min-height:44px; }
+.dropoff-project .reading { border-top:1px solid #dedbe6; padding-top:28px; }
+.dropoff-project footer { border-top:1px solid #dedbe6; padding-top:20px; }
+.dropoff-project :is(#methods-title,#source,#overview) { scroll-margin-top:20px; }
+@media(max-width:850px) {
+  .dropoff-project .analysis-grid { grid-template-columns:minmax(0,1fr); }
+  .dropoff-project .turn-inspector dl { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; }
+  .dropoff-project .turn-inspector .small { margin-bottom:0; }
+}
+@media(max-width:650px) {
+  .dropoff-project main { padding:28px 16px; }
+  .dropoff-project .research-nav { padding:18px 16px; gap:14px; align-items:start; flex-direction:column; }
+  .dropoff-project .research-nav>div { gap:22px; }
+  .dropoff-project .plot-panel { padding:18px 10px 14px; }
+  .dropoff-project .chart-head { display:block; padding-inline:8px; }
+  .dropoff-project .chart-head span { display:block; margin:8px 0; }
+  .dropoff-project .plot-panel .small { padding-inline:8px; }
+  .dropoff-project .turn-inspector { padding:20px; }
+  .dropoff-project .turn-inspector dd { font-size:1.35rem; }
+  .dropoff-project .heading .badge { display:inline-block; margin-top:10px; }
+  .dropoff-project .method { padding:14px; }
 }
